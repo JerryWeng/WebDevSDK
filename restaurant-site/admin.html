@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manage Menu — Ember &amp; Oak</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="admin-header">
+    <div class="admin-header-inner">
+      <a class="logo" href="index.html">
+        <svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true">
+          <path d="M24 4C15 14 10 22 10 30a14 14 0 0 0 28 0c0-8-5-16-14-26Z" />
+        </svg>
+        <span>Ember &amp; Oak</span>
+      </a>
+      <a class="admin-back-link" href="index.html">&larr; Back to site</a>
+    </div>
+  </header>
+
+  <main class="admin-main">
+    <div class="admin-main-inner">
+      <h1>Manage Menu</h1>
+      <p class="section-lede">
+        Add, edit, or remove items from the Ember &amp; Oak menu. Changes here are
+        saved directly to the restaurant's menu database.
+      </p>
+
+      <div id="menu-widget"></div>
+    </div>
+  </main>
+
+  <script type="module" src="./admin.js"></script>
+</body>
+</html>

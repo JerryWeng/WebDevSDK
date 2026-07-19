@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ember &amp; Oak — Wood-Fired BBQ</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="logo" href="#home">
+        <svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true">
+          <path d="M24 4C15 14 10 22 10 30a14 14 0 0 0 28 0c0-8-5-16-14-26Z" />
+        </svg>
+        <span>Ember &amp; Oak</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#hours">Hours &amp; Location</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-inner">
+        <p class="eyebrow">Wood-fired &middot; Low &amp; Slow &middot; Est. 2015</p>
+        <h1>Ember &amp; Oak</h1>
+        <p class="hero-tagline">Real barbecue, smoked for hours over post oak. Pull up a seat.</p>
+        <a class="button" href="#menu">See the menu</a>
+      </div>
+    </section>
+
+    <section id="about" class="section about">
+      <div class="section-inner">
+        <h2>Our story</h2>
+        <p>
+          Ember &amp; Oak started as a single smoker in a gravel parking lot and grew into
+          the neighborhood's home for proper barbecue. Everything on our menu is smoked
+          low and slow over post oak, the same way it's always been done. No shortcuts,
+          no gas-assist — just fire, smoke, and time.
+        </p>
+      </div>
+    </section>
+
+    <section id="menu" class="section menu">
+      <div class="section-inner">
+        <h2>Menu</h2>
+        <p class="section-lede">A few of the regulars. Ask about the daily specials board.</p>
+
+        <ul class="menu-list">
+          <li class="menu-item">
+            <div class="menu-item-heading">
+              <h3>Smoked Brisket Plate</h3>
+              <span class="price">$19</span>
+            </div>
+            <p>14-hour post oak smoked brisket, choice of two sides, pickles &amp; white bread.</p>
+          </li>
+
+          <li class="menu-item">
+            <div class="menu-item-heading">
+              <h3>Pulled Pork Sandwich</h3>
+              <span class="price">$13</span>
+            </div>
+            <p>Slow-smoked pork shoulder, house slaw, brioche bun, side of choice.</p>
+          </li>
+
+          <li class="menu-item">
+            <div class="menu-item-heading">
+              <h3>Burnt Ends</h3>
+              <span class="price">$16</span>
+            </div>
+            <p>Caramelized brisket point, tossed in our smoked tomato glaze.</p>
+          </li>
+
+          <li class="menu-item">
+            <div class="menu-item-heading">
+              <h3>Smoked Half Chicken</h3>
+              <span class="price">$15</span>
+            </div>
+            <p>Brined and smoked over oak, finished with a vinegar-pepper glaze.</p>
+          </li>
+
+          <li class="menu-item">
+            <div class="menu-item-heading">
+              <h3>Mac &amp; Cheese</h3>
+              <span class="price">$6</span>
+            </div>
+            <p>Cast-iron baked, smoked cheddar, toasted breadcrumb top.</p>
+          </li>
+
+          <li class="menu-item">
+            <div class="menu-item-heading">
+              <h3>Skillet Cornbread</h3>
+              <span class="price">$5</span>
+            </div>
+            <p>Honey butter, served warm straight from the skillet.</p>
+          </li>
+
+          <li class="menu-item">
+            <div class="menu-item-heading">
+              <h3>Peach Cobbler</h3>
+              <span class="price">$7</span>
+            </div>
+            <p>Warm, with a scoop of vanilla bean ice cream.</p>
+          </li>
+
+          <li class="menu-item">
+            <div class="menu-item-heading">
+              <h3>House-Made Lemonade</h3>
+              <span class="price">$4</span>
+            </div>
+            <p>Fresh-squeezed, brewed sweet or unsweet.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="hours" class="section hours">
+      <div class="section-inner hours-grid">
+        <div>
+          <h2>Hours</h2>
+          <dl class="hours-list">
+            <div><dt>Mon &ndash; Thu</dt><dd>11:00am &ndash; 8:00pm</dd></div>
+            <div><dt>Fri &ndash; Sat</dt><dd>11:00am &ndash; 9:00pm</dd></div>
+            <div><dt>Sunday</dt><dd>12:00pm &ndash; 6:00pm</dd></div>
+          </dl>
+        </div>
+        <div>
+          <h2>Location</h2>
+          <p>
+            412 Kiln Street<br />
+            Millbrook, TX 78660
+          </p>
+          <p>(512) 555-0142</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="section-inner">
+        <h2>Get in touch</h2>
+        <p>Private events, catering, or just to say hi — we'd love to hear from you.</p>
+        <a class="button button-outline" href="mailto:hello@emberandoak.example">hello@emberandoak.example</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>&copy; 2026 Ember &amp; Oak. All rights reserved.</span>
+      <nav class="footer-nav">
+        <a href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#contact">Contact</a>
+        <a href="admin.html">Manage Menu</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="menu.js"></script>
+</body>
+</html>

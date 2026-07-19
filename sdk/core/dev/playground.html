@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>sdk/core playground</title>
+  <style>
+    /*
+      Deliberately hostile host-page styles. This is the isolation test: if Shadow DOM
+      encapsulation is working, none of this should affect the widget below the
+      divider, and the widget's own styles should not affect this page around it.
+    */
+    * {
+      box-sizing: content-box !important;
+    }
+    body {
+      font-family: "Comic Sans MS", cursive;
+      background: #111;
+      color: #0f0;
+      padding: 40px;
+    }
+    button {
+      all: unset;
+      background: hotpink;
+      color: white;
+      padding: 20px;
+      font-size: 24px;
+      border: 5px dashed yellow;
+      cursor: pointer;
+    }
+    table, th, td {
+      border: 10px solid red !important;
+    }
+    h1, h2, h3 {
+      color: red !important;
+      text-decoration: underline wavy lime;
+    }
+  </style>
+</head>
+<body>
+  <h1>Host page (deliberately hostile styles)</h1>
+  <p>
+    Everything below the divider is the SDK widget, mounted into a Shadow DOM subtree.
+    If isolation works: this page's chaotic CSS above should not affect the widget's
+    buttons/table/form, and the widget's own styles should not affect this text or the
+    "Unmount" button.
+  </p>
+
+  <button type="button" id="unmount-button">Unmount widget</button>
+
+  <hr />
+
+  <div id="widget-container"></div>
+
+  <script type="module" src="./playground.ts"></script>
+</body>
+</html>

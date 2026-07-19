@@ -1,0 +1,13 @@
+# dependencies
+node_modules/
+
+# build output (restaurant-site/vendor/ is deliberately committed — see its README)
+dist/
+*.tsbuildinfo
+
+# local database — regenerate with `npm run seed` in backend/
+backend/data.sqlite
+
+# tooling/session artifacts
+.playwright-mcp/
+.DS_Store
