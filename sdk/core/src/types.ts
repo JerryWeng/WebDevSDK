@@ -12,7 +12,7 @@ export interface MenuSdkConfig {
   apiUrl: string;
   /** Scoped credential proving the host is allowed to manage a specific restaurant's menu — the token alone identifies which restaurant. Never hardcode this in the SDK — the host supplies it. */
   token: string;
-  theme?: "light" | "dark" | "red" | "pink";
+  theme?: "light" | "dark";
 }
 
 export interface MenuSdkInstance {

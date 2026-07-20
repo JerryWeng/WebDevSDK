@@ -27,8 +27,8 @@ export function mount(container: HTMLElement, config: MenuSdkConfig): MenuSdkIns
   const api = createApiClient(config);
   const store = createStore(api);
 
-  const unsubscribe = store.subscribe(() => render(wrapper, store));
-  render(wrapper, store);
+  const unsubscribe = store.subscribe(() => render(wrapper, store)); // listener is the render function, so when state changes, render is called
+  render(wrapper, store); // does the first render to show the component
   void store.refresh();
 
   // The menu can be edited elsewhere (another tab, another admin surface), so
